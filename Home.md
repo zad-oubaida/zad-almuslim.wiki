@@ -16,9 +16,7 @@
 ## الدليل الرسمي
 
 للتعرف على المشروع بصورة أشمل، يمكنك زيارة:
-
-[[زاد عبيدة | الدليل الرسمي للمشروع](https://github.com/zad-oubaida/zad-almuslim/wiki/%D8%B2%D8%A7%D8%AF-%D8%B9%D8%A8%D9%8A%D8%AF%D8%A9-%7C-%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9)](https://github.com/zad-oubaida/zad-almuslim/wiki/%D8%B2%D8%A7%D8%AF-%D8%B9%D8%A8%D9%8A%D8%AF%D8%A9-%7C-%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9)
-
+(https://github.com/zad-oubaida/zad-almuslim/wiki/زاد-عبيدة-الدليل-الرسمي-للمشروع)
 ## رسالتنا
 
 نشر العلم النافع، وتيسير الوصول إلى المحتوى الإسلامي الموثوق، والمساهمة في تعزيز الصلة بالله.
